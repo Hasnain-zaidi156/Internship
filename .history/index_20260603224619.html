@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semantic HTML Layout</title>
+    <style>
+        /* Basic reset and font setup */
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+            background-color: #747070;
+            color: #333333;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            box-sizing: border-box;
+            min-height: 100vh;
+        }
+
+        /* Common styling for layout blocks to match the image */
+        header,
+        nav,
+        aside,
+        main,
+        footer {
+            background-color: #ebf0f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            font-size: 16px;
+        }
+
+        /* Top full-width sections */
+        header {
+            height: 50px;
+        }
+
+        nav {
+            height: 40px;
+        }
+
+        /* Middle section container using CSS Grid (No divs used) */
+        section {
+            display: grid;
+            grid-template-columns: 1fr 3fr 1fr;
+            gap: 15px;
+            flex-grow: 1;
+            /* Allows the middle section to expand */
+        }
+
+        /* Specific heights for content areas */
+        aside,
+        main {
+            min-height: 400px;
+        }
+
+        /* Bottom full-width section */
+        footer {
+            height: 50px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Header
+    </header>
+
+    <nav>
+        Navigation Menu
+    </nav>
+
+    <section>
+        <aside>
+            Content
+        </aside>
+
+        <main>
+            Main Content
+        </main>
+
+        <aside>
+            Content
+        </aside>
+    </section>
+
+    <footer>
+        Footer
+    </footer>
+
+</body>
+
+</html>
